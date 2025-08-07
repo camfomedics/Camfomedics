@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Anmeldung – Camfomedics Annual Meeting 2025</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            max-width: 600px;
+            margin: auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #333;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 15px;
+            background-color: #0073e6;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #005bb5;
+        }
+        .event-details {
+            background-color: #eef3f7;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-left: 5px solid #0073e6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Anmeldung</h1>
+        <div class="event-details">
+            <h2>Camfomedics Annual Meeting 2025</h2>
+            <p><strong>Interdisziplinäres Symposium:</strong> Onkologie – Gynäkologie – Neurologie</p>
+            <p><strong>Datum:</strong> Samstag, 4. Oktober 2025</p>
+            <p><strong>Uhrzeit:</strong> 09:00 – 15:00 Uhr</p>
+            <p><strong>Ort:</strong> Innovationszentrum Westspitze Tübingen,<br>
+            Eisenbahnstraße 1, 72072 Tübingen</p>
+        </div>
+
+        <form action="https://example.com/anmeldung" method="post">
+            <label for="titel">Titel</label>
+            <input type="text" id="titel" name="titel">
+
+            <label for="vorname">Vorname</label>
+            <input type="text" id="vorname" name="vorname" required>
+
+            <label for="nachname">Nachname</label>
+            <input type="text" id="nachname" name="nachname" required>
+
+            <label for="anschrift">Privatanschrift</label>
+            <textarea id="anschrift" name="anschrift" rows="3" required></textarea>
+
+            <label for="email">E-Mail</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="telefon">Telefonnummer</label>
+            <input type="tel" id="telefon" name="telefon">
+
+            <label for="beruf">Beruf / Fachbereich</label>
+            <input type="text" id="beruf" name="beruf">
+
+            <label for="funktion">Funktion</label>
+            <input type="text" id="funktion" name="funktion">
+
+            <button type="submit">Anmelden</button>
+        </form>
+    </div>
+</body>
+</html>
